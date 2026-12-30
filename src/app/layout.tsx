@@ -8,7 +8,7 @@ const geist = Geist({ subsets: ["latin"], weight: ["200", "300", "400", "500"], 
 const geistMono = Geist_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-mono" });
 
 export const metadata: Metadata = {
-    metadataBase: new URL("https://kumar3202.github.io"),
+    metadataBase: new URL("https://kumarpadari.tech"),
     title: "Kumara Swamy Padari",
     description: "Backend and full-stack engineer. CS master's at Northeastern.",
     icons: { icon: "/favicon-32x32.png" },
