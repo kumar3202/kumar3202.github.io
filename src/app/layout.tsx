@@ -21,8 +21,8 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: ReactNode }) {
     return (
         // next-themes writes the theme before React hydrates, which React would otherwise flag.
-        <html lang="en" suppressHydrationWarning>
-            <body className={`${geist.variable} ${geistMono.variable}`}>
+        <html lang="en" suppressHydrationWarning className={`${geist.variable} ${geistMono.variable}`}>
+            <body>
                 <ThemeProvider attribute="data-theme" defaultTheme="dark" enableSystem={false} storageKey="theme">
                     {children}
                 </ThemeProvider>
