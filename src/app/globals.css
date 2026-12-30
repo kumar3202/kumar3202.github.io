@@ -216,8 +216,10 @@ a:focus-visible {
     top: 1.5rem;
     flex: 0 1 210px;
     width: 210px;
+    height: auto;
     max-width: 100%;
     display: block;
+    object-fit: contain;
     border-radius: 18px;
 }
 section {
