@@ -972,6 +972,7 @@ body.condensed.menu #theme {
 }
 .tagline .w {
     display: inline-block;
+    white-space: pre;
     animation: fadeup 0.34s cubic-bezier(0.22, 1, 0.36, 1) backwards;
     animation-delay: var(--d, 0s);
 }
