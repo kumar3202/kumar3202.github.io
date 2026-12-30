@@ -46,7 +46,7 @@ function PaperCard({ paper }: { paper: Paper }) {
     const url = `https://doi.org/${paper.doi}`;
 
     return (
-        <article className={`exp rv${open ? " open" : ""}`}>
+        <article className="exp rv" data-open={open ? "" : undefined}>
             <span className="node">{paper.initials}</span>
             <div className="card">
                 <div className="card-head">
@@ -63,6 +63,11 @@ function PaperCard({ paper }: { paper: Paper }) {
                 </div>
 
                 <p className="sum">{paper.summary}</p>
+
+                {paper.thumb && (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img className="paper-thumb" src={paper.thumb} alt="" />
+                )}
 
                 <button className="more" type="button" onClick={() => setOpen((v) => !v)}>
                     {open ? "See Less " : "See More "}

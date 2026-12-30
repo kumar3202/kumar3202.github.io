@@ -39,7 +39,7 @@ function RoleCard({ role }: { role: (typeof roles)[number] }) {
     const [open, setOpen] = useState(false);
 
     return (
-        <article className={`exp rv${open ? " open" : ""}`}>
+        <article className="exp rv" data-open={open ? "" : undefined}>
             <span className="node">{role.initials}</span>
             <div className="card">
                 <div className="card-head">

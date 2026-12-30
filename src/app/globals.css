@@ -41,7 +41,9 @@ html {
 
 body {
     margin: 0;
-    background: var(--bg);
+    background-color: var(--bg);
+    background-image: radial-gradient(circle, var(--dot) 1px, transparent 1.4px);
+    background-size: 22px 22px;
     color: var(--text);
     font: 300 17px/1.6 var(--sans);
     -webkit-font-smoothing: antialiased;
@@ -178,7 +180,7 @@ a {
 }
 a:hover,
 a:focus-visible {
-    color: #fff;
+    color: var(--text);
 }
 a:focus-visible {
     outline: 1px solid var(--mark);
@@ -209,6 +211,19 @@ a:focus-visible {
     flex: 1 1 18rem;
     max-width: 30rem;
     min-width: 0;
+}
+@media (max-width: 700px) {
+    .hero-row {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    .hero-text {
+        max-width: none;
+    }
+    .pfp {
+        align-self: flex-start;
+        top: 0;
+    }
 }
 .pfp {
     position: relative;
@@ -601,7 +616,7 @@ footer {
     display: inline-block;
     transition: transform 0.25s ease;
 }
-.exp.open .more span {
+.exp[data-open] .more span {
     transform: rotate(180deg);
 }
 .detail {
@@ -610,7 +625,7 @@ footer {
     border-top: 1px solid var(--line);
     padding-top: 1.1rem;
 }
-.exp.open .detail {
+.exp[data-open] .detail {
     display: block;
 }
 .detail h4 {
@@ -763,8 +778,8 @@ footer {
 .shot img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
-    object-position: top left;
+    object-fit: contain;
+    object-position: center;
     display: block;
 }
 .ph {
@@ -1184,7 +1199,7 @@ body.leaving #bar {
 .ebox {
     margin: 0;
     display: flex;
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
     align-items: baseline;
     gap: 0.4rem;
     border: 1px solid var(--line);
@@ -1194,15 +1209,10 @@ body.leaving #bar {
     font-size: 0.8rem;
     letter-spacing: 0.01em;
     width: 100%;
-    overflow: hidden;
 }
 .ebox b,
 .ebox em {
-    white-space: nowrap;
-}
-.ebox em {
-    overflow: hidden;
-    text-overflow: ellipsis;
+    white-space: normal;
 }
 @media (max-width: 760px) {
     .ebox {
@@ -1223,6 +1233,17 @@ body.leaving #bar {
         grid-template-columns: 1fr;
         gap: 0.35rem;
     }
+}
+.paper-thumb {
+    display: block;
+    width: 100%;
+    max-height: 160px;
+    margin: 0.9rem 0 0;
+    object-fit: contain;
+    object-position: left center;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: color-mix(in srgb, var(--text) 4%, transparent);
 }
 .card-head h3 a {
     color: var(--text);
@@ -1368,7 +1389,7 @@ body.leaving #bar {
 .cover img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
     display: block;
 }
 .back {
@@ -1440,8 +1461,8 @@ body.leaving #bar {
 .shotbox img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
-    object-position: top left;
+    object-fit: contain;
+    object-position: center;
     display: block;
 }
 .cap {

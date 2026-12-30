@@ -69,7 +69,9 @@ export default function ProjectPage({ project }: { project: Project }) {
                                     {section.heading}
                                 </h2>
                                 <p className="rv">{section.text}</p>
-                                {section.shots && <Shots shots={section.shots} />}
+                                {section.shots?.some((shot) => shot.src) && (
+                                    <Shots shots={section.shots.filter((shot) => shot.src)} />
+                                )}
                             </div>
                         ))}
 

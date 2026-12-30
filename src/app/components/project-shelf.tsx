@@ -32,8 +32,10 @@ export default function ProjectShelf() {
                 best = i;
             }
         });
+        // When every card already fits, the first card is the one in view.
+        if (el.scrollWidth <= el.clientWidth + 4) best = 0;
         // The last card never reaches the left edge, so the end is its own case.
-        if (el.scrollLeft >= el.scrollWidth - el.clientWidth - 4) best = cards.length - 1;
+        else if (el.scrollLeft >= el.scrollWidth - el.clientWidth - 4) best = cards.length - 1;
         setActive(best);
     }, []);
 

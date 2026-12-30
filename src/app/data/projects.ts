@@ -49,12 +49,12 @@ export const projects: Project[] = [
         tech: ["React Flow", "FastAPI", "ChromaDB", "Postgres"],
         source: "https://github.com/kumar3202/NO_CODE_AI_WORKFLOW",
         live: "https://no-code-ai-workflow-chi.vercel.app/",
-        thumb: "",
+        thumb: "/images/projects/workflow.png",
         page: {
             tagline: "build llm pipelines by connecting nodes on a canvas.",
             intro: "A visual builder for language model pipelines. You drag nodes onto a canvas, connect them, and the backend walks the resulting graph and runs it. Nothing is hardcoded: the shape of the pipeline is whatever you draw, and you bring your own API keys so nothing is billed to the app.",
-            cover: "",
-            hero: "",
+            cover: "/images/projects/workflow.png",
+            hero: "/images/projects/workflow.png",
             sections: [
                 {
                     id: "canvas",
@@ -62,7 +62,7 @@ export const projects: Project[] = [
                     text: "The front end is React Flow. Each node is a step, an input, a retrieval, a model call, an output, and the edges are the order they run in. Dragging a connection changes the pipeline immediately, with no config file in between.",
                     shots: [
                         {
-                            src: "",
+                            src: "/images/projects/workflow.png",
                             alt: "The canvas with several nodes connected",
                             lead: "Composing a pipeline.",
                             caption: "Nodes connect in any order, and the graph is the program.",
@@ -108,12 +108,12 @@ export const projects: Project[] = [
         tech: ["FastAPI", "PyMuPDF", "Gemini", "Postgres"],
         source: "https://github.com/kumar3202/AI-ATS-Scanner",
         live: "https://ai-ats-scanner.vercel.app/",
-        thumb: "",
+        thumb: "/images/projects/ats.png",
         page: {
             tagline: "scores a resume against a job description, and keeps the history.",
             intro: "Applicant tracking systems rank a resume before a person ever reads it, and you cannot see the score. This gives you one. Paste a job description, upload a resume, and it returns a compatibility score out of 100 with the reasoning behind it. Every run is kept, so you can tell whether an edit actually helped or just felt better.",
-            cover: "",
-            hero: "",
+            cover: "/images/projects/ats.png",
+            hero: "/images/projects/ats.png",
             sections: [
                 {
                     id: "reading",
@@ -121,7 +121,7 @@ export const projects: Project[] = [
                     text: "PyMuPDF parses the uploaded PDF into plain text, preserving the order a parser would see rather than the order the layout suggests. That matters: a two-column resume often reads correctly to a human and badly to a machine, and this shows you the machine's version.",
                     shots: [
                         {
-                            src: "",
+                            src: "/images/projects/ats.png",
                             alt: "The upload screen",
                             lead: "Upload and paste.",
                             caption: "A resume PDF and the job description it is being measured against.",

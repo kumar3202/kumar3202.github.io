@@ -13,6 +13,7 @@ export type Paper = {
     doi: string;
     /** Anything else for the citation, e.g. page numbers. */
     pages?: string;
+    thumb: string;
 };
 
 export const papers: Paper[] = [
@@ -26,6 +27,7 @@ export const papers: Paper[] = [
         authors: "Korutla, Garg, Pol, Shivandi, Gnanam, **Padari**, Amal",
         about: "A review of how machine learning is applied across the drug discovery pipeline, from target identification and molecular property prediction through to clinical trial design, and where the mechanistic understanding still has to come from the biology rather than the model.",
         doi: "10.1016/j.ailsci.2026.100183",
+        thumb: "/images/papers/drug.png",
     },
     {
         initials: "5G",
@@ -38,5 +40,6 @@ export const papers: Paper[] = [
         about: "Presented at the 19th International Conference on Information Assurance and Security. Covers the security vulnerabilities that 5G introduces to IoT deployments, the mitigations available, and the performance trade-offs each one carries.",
         doi: "10.1007/978-3-031-78928-1_38",
         pages: "387–396",
+        thumb: "/images/papers/5g.png",
     },
 ];
